@@ -157,27 +157,6 @@ basic.pause(50)   // 50 ms – interval pro opakované testování tlačítek
 - **Falešný start:** Kontrolu provádíš *jednou* po uplynutí čekací doby. Stačí zavolat `buttonIsPressed` pro obě tlačítka a rozhodnout.
 - **Polling interval:** Příliš krátký interval (< 10 ms) zbytečně zatěžuje procesor. Příliš dlouhý (> 100 ms) snižuje přesnost detekce stisku. Vhodný kompromis je 20–50 ms.
 
-
-
-> Open this page at [https://tomaskazda.github.io/pxt-reaction-game/](https://tomaskazda.github.io/pxt-reaction-game/)
-
-## Use as Extension
-
-This repository can be added as an **extension** in MakeCode.
-
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/tomaskazda/pxt-reaction-game** and import
-
-## Edit this project
-
-To edit this repository in MakeCode.
-
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/tomaskazda/pxt-reaction-game** and click import
-
 #### Metadata (used for search, rendering)
 
 * for PXT/microbit
